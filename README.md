@@ -1,4 +1,4 @@
-# 🚗 Galerist
+#  Galerist
 
 ### Car Dealership Management REST API
 
@@ -8,7 +8,7 @@ The application provides vehicle, dealership, customer, account and sales manage
 
 ---
 
-## ✨ Features
+##  Features
 
 * 🔐 JWT-based authentication
 * ♻️ Refresh token management
@@ -30,7 +30,7 @@ The application provides vehicle, dealership, customer, account and sales manage
 
 ---
 
-# 🏗️ Architecture
+#  Architecture
 
 The application follows a layered architecture designed to separate responsibilities between the API, business and persistence layers.
 
